@@ -6,3 +6,8 @@ Welcome to the palamar wiki!
 
 # Developer
 ## Creating Development Environment with Vagrant
+Easiest way to create development environment is using our Vagrant box. Please follow this guide to create development environment with Vagrant and Virtualbox.
+
+1. Install VitrualBox
+Installing VirtualBox is quite simple. Please visit following official VirtualBox site to download and install it:
+ [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
